@@ -12,7 +12,7 @@ To use this data with the model, first clone this repo onto your machine.
 git clone https://github.com/Emit07/wildfire-prediction-data
 ```
 
-If you are running the model via colab notebooks you have to upload this data to your drive. The default path to this data is in `wildfire_project/data/` or if you are looking at the Google Drive path `/content/drives/MyDrive/wildfire_project/data`. You are welcome to change this path in the notebooks, upload the files directly to colab, or run the model on your machine.
+If you are running the model via colab notebooks you have to upload this data to your drive. The default path to this data is in `wildfire_project/data/` or if you are looking at the Google Drive path `/content/drive/MyDrive/wildfire_project/data`. You are welcome to change this path in the notebooks, upload the files directly to colab, or run the model on your machine.
 
 ## Data Sources
 
